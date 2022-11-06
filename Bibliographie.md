@@ -1,6 +1,6 @@
 Ressources utiles et aides à la conception / compréhension de l'application:
 
-- AWS
+## AWS
 
 * [Gestion de credentials AWS](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html)
 
