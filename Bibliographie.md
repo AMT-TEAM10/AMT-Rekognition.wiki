@@ -2,8 +2,12 @@ Ressources utiles et aides à la conception / compréhension de l'application:
 
 ## AWS
 
-* [Gestion de credentials AWS](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html)
+* [Gestion de credentials](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html)
 
-* [Bucket AWS](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingBucket.html)
+* [Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingBucket.html)
 
-* [S3 AWS](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+* [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+
+* [Presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html)
+
+* [SDK](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/home.html)
