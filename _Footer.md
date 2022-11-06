@@ -1,0 +1,1 @@
+AMT-Rekognition par Nicolas Crausaz & Maxime Scharwath
