@@ -6,6 +6,8 @@ Ressources utiles et aides à la conception / compréhension de l'application:
 
 * [Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingBucket.html)
 
+* [Bucket - nommage](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html)
+
 * [S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
 
 * [Presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html)
