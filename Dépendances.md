@@ -8,5 +8,5 @@ Le projet repose sur les dépendances suivantes:
     > Nous permet de conserver des informations utiles (tels que des credentials) dans des fichiers `.env` afin de faciliter le changement de configuration entre plusieurs infrastructures (dev, prod...). Cette librairie est très simple à mettre en place et très lègère.
 
 * [Jackson](https://github.com/FasterXML/jackson)
-   > Jackson est une librairie permettant la sérialisation de données dans différents format en Java. Cette libraire est très populaire.
+   > Jackson est une librairie permettant la sérialisation de données dans différents format en Java. Cette libraire est très populaire dans le monde Java.
 
