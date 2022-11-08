@@ -13,3 +13,7 @@ Ressources utiles et aides à la conception / compréhension de l'application:
 * [Presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html)
 
 * [SDK](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/home.html)
+
+## Docker
+
+* [Docker build](https://docs.docker.com/engine/reference/commandline/build)
