@@ -30,6 +30,8 @@ services:
 ```
 
 La version actuelle de notre `Dockerfile` utilise le `jar` compilé localement. Nous utilisons une base `amazoncorretto:18-alpine` qui est une version AWS allégé avec Java 18.
+
+Pour la version actuelle, il n'y a pas de CLI donc nous copions l'image d'exemple `main.jpeg` directement dans l'image Docker.
  
 ```Dockerfile
 FROM amazoncorretto:18-alpine
