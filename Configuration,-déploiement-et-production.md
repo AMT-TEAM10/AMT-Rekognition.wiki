@@ -43,7 +43,9 @@ ENTRYPOINT ["java", "-jar", "app.jar"]
 
 Après s'être connecté sur l'instance, entrer les commandes suivantes:
 
-> $ cd app \
-> $ docker compose up
+```bash
+$ cd app
+$ docker compose up
+```
 
 L'application s'exécutera dans un container, et son résultat sera affiché en fin d'exécution.
