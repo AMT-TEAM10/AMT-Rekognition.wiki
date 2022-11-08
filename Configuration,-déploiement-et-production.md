@@ -41,6 +41,25 @@ COPY main.jpeg ./main.jpeg
 ENTRYPOINT ["java", "-jar", "app.jar"]
 ```
 
+## Pour le futur
+
+Pour le futur, nous avons préparé un `Dockerfile` avec l'étape de build Maven intégré: 
+
+```Dockerfile
+FROM maven:3.8-amazoncorretto-18 AS build
+WORKDIR /app
+COPY . .
+RUN mvn install -DskipTests
+RUN mvn package -DskipTests
+
+FROM amazoncorretto:18-alpine
+WORKDIR /app
+COPY --from=build *.jar ./app.jar
+COPY main.jpeg ./main.jpeg
+ENTRYPOINT ["java", "-jar", "app.jar"]
+```
+
+# Execution
 Après s'être connecté sur l'instance, entrer les commandes suivantes:
 
 ```bash
