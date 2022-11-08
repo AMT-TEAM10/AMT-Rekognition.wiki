@@ -17,3 +17,9 @@ Ressources utiles et aides à la conception / compréhension de l'application:
 ## Docker
 
 * [Docker build](https://docs.docker.com/engine/reference/commandline/build)
+
+* [Installation de docker sur Debian](https://docs.docker.com/desktop/install/debian/)
+
+* [Correction de problème d'accès docker compose](https://phoenixnap.com/kb/docker-permission-denied)
+
+* [Image docker utilisée - Amazoncorretto](https://hub.docker.com/_/amazoncorretto)
