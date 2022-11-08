@@ -7,3 +7,34 @@ Après une discussion avec l'équipe de développement, le fait d'avoir le fichi
 # Environnement de production
 
 L'environnement de production est une instance AWS EC2. Nous avons choisi de faire tourner notre application dans un container Docker pour permettre une facilité de configuration et d'adaptation aux prochaines mise à jour et également de préparer une séparation en microservices.
+
+# Déploiement
+
+Nous avons choisis d'utiliser Docker pour exécuter notre délivrable sur l'instance en production. Nous utilisons un `Dockerfile` pour créer une image et un `docker-compose.yml` pour configurer l'exécution.
+
+Le `docker-compose.yml` est le suivant:
+```yml
+version: '3.9'
+services:
+  amt-10-rekognition:
+    build:
+      context: .
+      dockerfile: Dockerfile
+#   Si on veut utiliser un .env, utiliser la ligne ci-dessous au lieu du tableau environment
+#   env_file: .env
+    environment:
+      AWS_BUCKET_NAME: XXX
+      AWS_ACCESS_KEY_ID: XXX
+      AWS_SECRET_ACCESS_KEY: XXX
+      AWS_REGION: XXX
+```
+
+La version actuelle de notre `Dockerfile` utilise le `jar` compilé localement. Nous utilisons une base `amazoncorretto:18-alpine` qui est une version AWS allégé avec Java 18.
+ 
+```Dockerfile
+FROM amazoncorretto:18-alpine
+WORKDIR /app
+COPY *.jar ./app.jar
+COPY main.jpeg ./main.jpeg
+ENTRYPOINT ["java", "-jar", "app.jar"]
+```
