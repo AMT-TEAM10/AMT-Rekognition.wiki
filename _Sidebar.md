@@ -1,1 +1,0 @@
-Nicolas Crausaz & Maxime Scharwath
