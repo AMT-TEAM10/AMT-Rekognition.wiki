@@ -17,7 +17,3 @@ Ressources utiles et aides à la conception / compréhension de l'application:
 ## Docker
 
 * [Docker build](https://docs.docker.com/engine/reference/commandline/build)
-
-## Dépendences
-
-* [dotenv-java](https://github.com/cdimascio/dotenv-java)
